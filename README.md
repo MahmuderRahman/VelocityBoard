@@ -15,7 +15,7 @@
 
   ## Setup Instructions
   Clone the repository git-bash
-  https://github.com/MahmuderRahman/VelocityBoard/tree/master/VelocityBoard/VelocityBoard
+  https://github.com/MahmuderRahman/VelocityBoard/tree/master
 
 ## Update Database
   Connection string check appsettings.json
