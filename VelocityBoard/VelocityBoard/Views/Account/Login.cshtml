@@ -1,0 +1,47 @@
+﻿
+@{
+    ViewBag.Title = "Login";
+    Layout = "_LoginLayout";
+}
+
+<div class="container-fluid">
+    <div class="row justify-content-center align-items-center">
+        <div class="col-12 col-lg-7 col-md-12 col-sm-12 p-5 d-flex justify-content-center align-items-center">
+            <div class="login-right-col">
+               
+                <div class="login-form">
+                    <h2> Welcome to Velocity Board </h2>
+                    <p> Please sign in with your credentials </p>
+                    <form id="login-form">
+                        <div class="form-outline mb-4">
+                            <label class="form-label" for="form1Example13">User ID / E-Mail</label>
+                            <i class="far fa-user login-icon"></i>
+                            <input type="text" name="UserName" id="user-name" placeholder="Enter User ID" class="form-control form-control-lg" required="required" />
+                            <div class="validation-message"></div>
+                        </div>
+
+                        <div class="form-outline mb-2">
+                            <label class="form-label" for="form1Example23">Password</label>
+                            <i class="far fa-lock login-icon"></i>
+                            <input type="password" name="Password" id="password" placeholder="Enter password" class="form-control form-control-lg" required="required" />
+                            <div class="validation-message"></div>
+                        </div>
+
+                        <button type="submit" id="btn-login" class="btn btn-success btn-lg btn-block"> Login Now </button>
+                        <div class="mt-2 text-center">
+                            <a id="link-register" class="text-center text-sm cursor-pointer text-decoration-none" style="cursor: pointer;">
+                                No Account? Create new one.
+                            </a>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/ajax-manager.js"></script>
+    <script src="~/js/account.js"></script>
+}

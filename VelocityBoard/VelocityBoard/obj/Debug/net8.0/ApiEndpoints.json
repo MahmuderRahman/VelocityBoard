@@ -1,0 +1,100 @@
+[
+  {
+    "ContainingType": "VelocityBoard.Controllers.Account.API.AccountApiController",
+    "Method": "GetUserDropDown",
+    "RelativePath": "api/AccountApi/get-user-dropdown",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VelocityBoard.Controllers.Account.API.AccountApiController",
+    "Method": "Login",
+    "RelativePath": "api/AccountApi/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "VelocityBoard.ViewModels.LoginViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VelocityBoard.Controllers.Account.API.AccountApiController",
+    "Method": "Register",
+    "RelativePath": "api/AccountApi/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "VelocityBoard.ViewModels.RegisterViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VelocityBoard.Controllers.Account.API.DashboardApiController",
+    "Method": "Charts",
+    "RelativePath": "api/DashboardApi/charts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VelocityBoard.Controllers.Settings.API.ProjectApiController",
+    "Method": "CreateProject",
+    "RelativePath": "api/ProjectApi/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "VelocityBoard.DTOs.ProjectDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VelocityBoard.Controllers.Settings.API.ProjectApiController",
+    "Method": "GetAllProject",
+    "RelativePath": "api/ProjectApi/get-all-project",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VelocityBoard.Controllers.Account.API.DashboardApiController",
+    "Method": "Summary",
+    "RelativePath": "api/summary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VelocityBoard.Controllers.Account.API.DashboardApiController",
+    "Method": "GetTasks",
+    "RelativePath": "api/tasks",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

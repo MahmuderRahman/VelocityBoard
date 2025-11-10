@@ -1,0 +1,95 @@
+﻿@model VelocityBoard.DTOs.ProjectDto
+@{
+    ViewBag.Title = "Project Management";
+    Layout = "_Layout";
+}
+
+<div class="card mt-4">
+    <div class="card-header bg-secondary text-white d-flex justify-content-between align-items-center">
+        <span>Project List</span>
+        <a class="text-light ms-3 text-decoration-underline active" style="cursor:pointer;" href="/Dashboard/Dashboard">Dashboard</a>
+
+        <button type="button" id="btn-add-project" class="btn btn-light btn-sm">+ Add Project</button>
+    </div>
+    <div class="card-body table-responsive">
+        <table class="table table-bordered table-striped" id="project-table-element" style="width:100%"></table>
+    </div>
+</div>
+
+<!-- Project Modal -->
+<div class="modal fade" id="project-form-modal" tabindex="-1">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            @using (Html.BeginForm(null, null, FormMethod.Post, new { @id = "project-form", @class = "form-horizontal" }))
+            {
+                <div class="modal-header">
+                    <h5 class="modal-title">Project Entry</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row mb-3">
+                        <label class="col-lg-3 col-form-label">Project Name *</label>
+                        <div class="col-lg-9">
+                            @Html.TextBoxFor(m => m.Name, new { @class = "form-control", placeholder = "Project Name", id = "Name", required = "required" })
+                        </div>
+                    </div>             
+
+                    <div class="row mb-3">
+                        <label class="col-lg-3 col-form-label">Start Date *</label>
+                        <div class="col-lg-9">
+                            @Html.TextBoxFor(m => m.StartDate, new { @class = "form-control pick-date-global", placeholder = "DD-MM-YYYY", id = "StartDate", required = "required" })
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <label class="col-lg-3 col-form-label">End Date</label>
+                        <div class="col-lg-9">
+                            @Html.TextBoxFor(m => m.EndDate, new { @class = "form-control pick-date-global", placeholder = "DD-MM-YYYY", id = "EndDate" })
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <label class="col-lg-3 col-form-label">Description</label>
+                        <div class="col-lg-9">
+                            @Html.TextAreaFor(m => m.Description, new { @class = "form-control", placeholder = "Project Description", id = "Description", rows = 3 })
+                        </div>
+                    </div>
+
+                    <!-- Task Items Section -->
+                    <div class="card border mt-3">
+                        <div class="card-header bg-secondary text-white d-flex justify-content-between align-items-center">
+                            <span>Project Tasks</span>
+                            <button type="button" id="btnAddTask" class="btn btn-light btn-sm">+ Add Task</button>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="table-responsive">
+                                <table class="table table-bordered mb-0" id="taskItemTable">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th style="width: 35%">Task Name</th>
+                                            <th style="width: 25%">Status</th>
+                                            <th style="width: 15%">Priority</th>
+                                            <th style="width: 5%">Action</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button id="project-btn-save" type="button" class="btn btn-success">Save Project</button>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/ajax-manager.js"></script>
+    <script src="~/js/project.js" asp-append-version="true"></script>
+}

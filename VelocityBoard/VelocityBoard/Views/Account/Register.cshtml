@@ -1,0 +1,51 @@
+﻿
+@{
+    ViewBag.Title = "Register";
+    Layout = "_Layout";
+    }
+
+<div class="container-fluid">
+    <div class="row justify-content-center align-items-center">
+        <div class="col-12 col-lg-7 col-md-12 col-sm-12 p-5 d-flex justify-content-center">
+            <div class="login-right-col">
+                <div class="register-form">
+                    <h2>Welcome to Velocity Board </h2>
+                    <p>Please register your Account</p>
+                    <form id="form-register">
+                        <div class="form-outline mb-4">
+                            <label class="form-label">Employee ID / E-Mail</label>
+                            <input type="text" name="Email" id="reg-email" placeholder="Enter Employee ID or Email" class="form-control form-control-lg" required />
+                        </div>
+
+                        <div class="form-outline mb-4">
+                            <label class="form-label">Phone Number</label>
+                            <input type="text" name="PhoneNumber" id="reg-phone" placeholder="Enter Your Phone Number" class="form-control form-control-lg" required />
+                        </div>
+
+                        <div class="form-outline mb-4">
+                            <label class="form-label">User Name</label>
+                            <input type="text" name="UserName" id="reg-username" placeholder="Enter User Name" class="form-control form-control-lg" required />
+                        </div>
+
+                        <div class="form-outline mb-4">
+                            <label class="form-label">Password</label>
+                            <input id="reg-password" type="password" name="Password" placeholder="Enter Password" class="form-control form-control-lg" required />
+                        </div>
+
+                        <div class="form-outline mb-4">
+                            <label class="form-label">Confirm Password</label>
+                            <input id="reg-confirm-password" type="password" name="ConfirmPassword" placeholder="Enter Password" class="form-control form-control-lg" required />
+                        </div>
+                        <button type="submit" id="btn-register" class="btn btn-success btn-lg btn-block w-100"> Register Now </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/ajax-manager.js"></script>
+    <script src="~/js/account.js"></script>
+}

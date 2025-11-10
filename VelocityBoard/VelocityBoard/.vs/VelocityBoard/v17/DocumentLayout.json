@@ -1,0 +1,581 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\service\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:service\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\controllers\\account\\api\\accountapicontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:controllers\\account\\api\\accountapicontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\wwwroot\\js\\project.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:wwwroot\\js\\project.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\project\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\project\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\viewmodels\\dropdownviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:viewmodels\\dropdownviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\service\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:service\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\dtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:dtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\controllers\\settings\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:controllers\\settings\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\controllers\\settings\\api\\projectapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:controllers\\settings\\api\\projectapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\controllers\\account\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:controllers\\account\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\controllers\\account\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:controllers\\account\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\controllers\\account\\api\\dashboardapicontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:controllers\\account\\api\\dashboardapicontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\context\\velocityboarddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:context\\velocityboarddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|e:\\velocityboard\\velocityboard\\velocityboard\\wwwroot\\js\\ajax-manager.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{ED48C882-11DC-49CC-939A-FA9D9792576F}|VelocityBoard.csproj|solutionrelative:wwwroot\\js\\ajax-manager.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:18:17.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Service\\AccountService.cs",
+              "RelativeDocumentMoniker": "Service\\AccountService.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Service\\AccountService.cs",
+              "RelativeToolTip": "Service\\AccountService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA0wBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:10.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountApiController .cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\API\\AccountApiController .cs",
+              "RelativeDocumentMoniker": "Controllers\\Account\\API\\AccountApiController .cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\API\\AccountApiController .cs",
+              "RelativeToolTip": "Controllers\\Account\\API\\AccountApiController .cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:11.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAWwBoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:17:35.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "account.js",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\account.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\account.js",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\account.js",
+              "RelativeToolTip": "wwwroot\\js\\account.js",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAwwI0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-10T16:15:10.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "project.js",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\project.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\project.js",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\project.js",
+              "RelativeToolTip": "wwwroot\\js\\project.js",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAH0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-10T16:15:33.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Dashboard\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard\\Dashboard.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Dashboard\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Dashboard\\Dashboard.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:17:43.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_LoginLayout.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginLayout.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:18:25.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:18:46.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:18:28.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:18:31.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:18:35.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:18:37.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T16:18:40.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Project\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Project\\Index.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Project\\Index.cshtml",
+              "RelativeToolTip": "Views\\Project\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:18:04.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T16:17:28.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:25.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LoginViewModel.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:23.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DropDownViewModel.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\ViewModels\\DropDownViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DropDownViewModel.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\ViewModels\\DropDownViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DropDownViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:21.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Service\\ProjectService.cs",
+              "RelativeDocumentMoniker": "Service\\ProjectService.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Service\\ProjectService.cs",
+              "RelativeToolTip": "Service\\ProjectService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:15.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "Models\\TaskItem.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\TaskItem.cs",
+              "RelativeToolTip": "Models\\TaskItem.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:06.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Project.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "Models\\Project.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\Project.cs",
+              "RelativeToolTip": "Models\\Project.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:02.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:17:01.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:57.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProjectDto.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\DTOs\\ProjectDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ProjectDto.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\DTOs\\ProjectDto.cs",
+              "RelativeToolTip": "DTOs\\ProjectDto.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:48.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:42.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Settings\\ProjectController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Settings\\ProjectController.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Settings\\ProjectController.cs",
+              "RelativeToolTip": "Controllers\\Settings\\ProjectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:40.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProjectApiController.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Settings\\API\\ProjectApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Settings\\API\\ProjectApiController.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Settings\\API\\ProjectApiController.cs",
+              "RelativeToolTip": "Controllers\\Settings\\API\\ProjectApiController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:35.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Account\\DashboardController.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\Account\\DashboardController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:30.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Account\\AccountController.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\Account\\AccountController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:27.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DashboardApiController .cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\API\\DashboardApiController .cs",
+              "RelativeDocumentMoniker": "Controllers\\Account\\API\\DashboardApiController .cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Controllers\\Account\\API\\DashboardApiController .cs",
+              "RelativeToolTip": "Controllers\\Account\\API\\DashboardApiController .cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:19.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "VelocityBoardDbContext.cs",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Context\\VelocityBoardDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\VelocityBoardDbContext.cs",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\Context\\VelocityBoardDbContext.cs",
+              "RelativeToolTip": "Context\\VelocityBoardDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:16:00.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "site.js",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-10T16:15:52.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "dashboard.js",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\dashboard.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\dashboard.js",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\dashboard.js",
+              "RelativeToolTip": "wwwroot\\js\\dashboard.js",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-10T16:15:24.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ajax-manager.js",
+              "DocumentMoniker": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\ajax-manager.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\ajax-manager.js",
+              "ToolTip": "E:\\VelocityBoard\\VelocityBoard\\VelocityBoard\\wwwroot\\js\\ajax-manager.js",
+              "RelativeToolTip": "wwwroot\\js\\ajax-manager.js",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-10T16:15:21.803Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
